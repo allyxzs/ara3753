@@ -1,0 +1,10 @@
+name: ara3753
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Schedules & Routines Rhythm & Rest Estimator — estimates rhythm over weekly routines: active and rest totals, active share of the day and an effort score from your own hours (ARA 3753, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara3753:
+    main: src/main.cr
